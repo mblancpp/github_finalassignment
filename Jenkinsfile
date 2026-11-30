@@ -12,7 +12,7 @@ pipeline {
         }
         stage('Run Unit Tests') {
             steps {
-                sh 'pytest test_app.py'
+                sh 'python3 -m pytest test_app.py'
             }
         }
         stage('Build Docker Image') {
